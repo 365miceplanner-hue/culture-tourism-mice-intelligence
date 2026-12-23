@@ -30,6 +30,7 @@ briefs/
 assets/og_cover.png   소셜 공유 커버 (1640×924)
 assets/banner_axis_{a,b,c,d}.webp  4개 축 상단 와이드 배너 (1200×320, WebP, lazy-load)
 assets/top3_{1,2,3}.webp           TOP 3 카드 대표 이미지 (640×360, WebP, lazy-load)
+assets/relocation_20261223_p3.webp  특집 · 제2차 공공기관 지방이전 지역별 배치 인포그래픽 (1200×1719, WebP, lazy-load)
 robots.txt · sitemap.xml
 ```
 
