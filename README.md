@@ -28,8 +28,12 @@ data_articles.json    선별 기사 36건 (axis·title·source·date·time·url�
 briefs/
   2026-12-23-vol01.pdf        VOL. 01 주간 브리프 (A4 2쪽, Pretendard 임베드)
 assets/og_cover.png   소셜 공유 커버 (1640×924)
+assets/banner_axis_{a,b,c,d}.webp  4개 축 상단 와이드 배너 (1200×320, WebP, lazy-load)
+assets/top3_{1,2,3}.webp           TOP 3 카드 대표 이미지 (640×360, WebP, lazy-load)
 robots.txt · sitemap.xml
 ```
+
+- 대표 이미지 7장은 전부 AI 생성 이미지(저작권 이슈 없음)이며, `build_portal.py`는 `assets/`에 파일이 있을 때만 `<img>`를 출력합니다.
 
 ## 매일 자동 갱신
 
