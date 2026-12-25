@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>전국 문화·관광재단 공개 DB · 171곳 | 문화·예술·관광·MICE 인텔리전스</title>
+<meta name="description" content="전국 문화·관광재단 171곳의 공개 정보(지역·기관명·기관 유형·구분·웹사이트·이메일 유형·검증일·공개 이메일 확인)를 필터와 정렬로 찾아보는 공개 DB 대시보드. 2026-12-25 조사 기준.">
+<link rel="canonical" href="https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/foundations/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="문화·예술·관광·MICE 인텔리전스">
+<meta property="og:title" content="전국 문화·관광재단 공개 DB · 171곳">
+<meta property="og:description" content="전국 문화·관광재단 171곳의 공개 정보를 필터와 정렬로 찾아보는 공개 DB 대시보드. 2026-12-25 조사 기준.">
+<meta property="og:url" content="https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/foundations/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c1a33'/%3E%3Ctext x='31' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23ffffff'%3EK%3C/text%3E%3Ccircle cx='49' cy='48' r='6' fill='%23b48a2c'/%3E%3C/svg%3E">
+<link rel="stylesheet" crossorigin="anonymous"
+      href="https://cdn.jsdelivr.net/npm/@perspective-dev/viewer@5.13.1/dist/css/themes.css">
+<style>
+  /* docs/DESIGN.md : Pickle 미니앱 모드 토큰 (라이트/다크) + 브랜드 프리미티브 clay */
+  :root {
+    color-scheme: light dark;
+    --page: #F7F8F5; --card: #FFFFFF; --fill: #F3F4F6;
+    --ink: #111214; --headline: #16233A; --quiet: #6B7078; --faint: #9AA0A8;
+    --key: #16233A; --on-key: #FFFFFF; --hairline: #E4E7EA;
+    --ok: #2F6B5A; --warn: #8A6415; --danger: #C81E1E; --focus: #245C98;
+    --clay: #C2603C; --clay-strong: #A9512F; --cobalt: #245C98;
+    --accent-bar: #C2603C;
+    --zebra: color-mix(in srgb, var(--ink) 4%, var(--card));
+    --font: Pretendard, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 120ms; --dur-base: 180ms; --dur-slow: 240ms;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #101114; --card: #1B1D22; --fill: rgb(255 255 255 / .07);
+      --ink: #F4F5F7; --headline: #ECE7DC; --quiet: #B6BAC4; --faint: #838A96;
+      --key: #ECE7DC; --on-key: #111214; --hairline: rgb(255 255 255 / .10);
+      --ok: #7FD1A6; --warn: #E8C57A; --danger: #FCA5A5; --focus: #E8C57A;
+      --clay: #C2603C; --clay-strong: #E8C57A; --cobalt: #E8C57A;
+      --accent-bar: #E8C57A;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, p { margin: 0; }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .shell {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 720px) { .shell { padding-left: 32px; padding-right: 32px; } }
+
+  /* 머리말: 히어로 없이 내용으로 바로 연다 */
+  .head h1 {
+    font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em;
+    color: var(--headline); text-wrap: balance;
+  }
+  .lede {
+    margin-top: 8px; max-width: 65ch; color: var(--quiet);
+    font-size: 15px; line-height: 1.5;
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  .lede strong { color: var(--headline); font-weight: 600; }
+
+  /* 요약 타일 4개 */
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px; margin-top: 20px;
+  }
+  .tile {
+    position: relative; overflow: hidden; min-width: 0;
+    background: var(--card); border-radius: 20px; padding: 20px;
+  }
+  .tile::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: var(--headline);
+  }
+  .tile-live::before { background: var(--accent-bar); }
+  .tile-label { font-size: 13px; font-weight: 600; line-height: 1.3; color: var(--quiet); }
+  .tile-value {
+    margin-top: 8px; color: var(--headline);
+    font-size: clamp(32px, 4vw, 40px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em;
+  }
+  .tile-value .unit {
+    margin-left: 4px; font-size: 0.6em; font-weight: 400; letter-spacing: 0; color: var(--quiet);
+  }
+  .tile-sub { margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--quiet); }
+
+  /* 필터·정렬 */
+  .controls {
+    display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 16px 12px; align-items: end;
+    margin-top: 20px; padding: 20px;
+    background: var(--card); border-radius: 20px;
+  }
+  .field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .field-label { font-size: 13px; font-weight: 600; line-height: 1.3; color: var(--quiet); }
+  .field.search { grid-column: span 4; }
+  .field.region, .field.emailType, .field.emailFound, .field.sort { grid-column: span 2; }
+  .field.group { grid-column: span 10; }
+  .field input, .field select {
+    width: 100%; min-height: 48px; padding: 0 12px;
+    border: 0; border-radius: 12px; background: var(--fill); color: var(--ink);
+    font-size: 15px; line-height: 1.5;
+    -webkit-appearance: none; appearance: none;
+  }
+  .field input::placeholder { color: var(--faint); }
+  .select-wrap { position: relative; display: block; }
+  .select-wrap select { padding-right: 36px; cursor: pointer; }
+  .select-wrap svg {
+    position: absolute; right: 12px; top: 50%; width: 16px; height: 16px; margin-top: -8px;
+    color: var(--quiet); pointer-events: none;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px;
+    background: var(--fill); color: var(--ink);
+    font-size: 13px; font-weight: 600; line-height: 1.3; white-space: nowrap; cursor: pointer;
+    transition: transform var(--dur-fast) var(--ease);
+  }
+  .chip[aria-pressed="true"] { background: var(--key); color: var(--on-key); }
+  .reset {
+    grid-column: span 2; min-height: 48px; padding: 0 16px; border: 0; border-radius: 12px;
+    background: var(--key); color: var(--on-key);
+    font-size: 13px; font-weight: 600; line-height: 1.3; white-space: nowrap; cursor: pointer;
+    transition: transform var(--dur-fast) var(--ease);
+  }
+  .chip:active, .reset:active { transform: scale(.97); }
+
+  .filter-line {
+    margin: 12px 4px 0; color: var(--quiet); font-size: 13px; line-height: 1.45;
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  .filter-line strong { color: var(--headline); font-weight: 600; }
+
+  /* 표 */
+  .grid-card { margin-top: 16px; background: var(--card); border-radius: 20px; overflow: hidden; }
+  .grid-head {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: 4px 16px; padding: 20px 20px 12px;
+  }
+  .grid-head h2 {
+    font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; color: var(--headline);
+  }
+  .hint { color: var(--quiet); font-size: 13px; line-height: 1.45; }
+  perspective-viewer {
+    display: block; width: 100%; height: min(64vh, 620px); min-height: 420px;
+  }
+  perspective-viewer[hidden] { display: none; }
+  /* Perspective Pro 테마 색을 docs/DESIGN.md 토큰으로 맞춘다 (호스트 + 내부 플러그인 요소) */
+  perspective-viewer[theme="Pro"],
+  perspective-viewer [theme="Pro"] {
+    color-scheme: light dark;
+    --psp--background-color: var(--card);
+    --psp--color: var(--ink);
+    --psp-inactive--color: var(--quiet);
+    --psp-inactive--border-color: var(--hairline);
+    --psp-active--color: var(--focus);
+    --psp-error--color: var(--danger);
+    --psp-datagrid--zebra--color: var(--zebra);
+    --psp-datagrid--hover--border-color: var(--hairline);
+    --psp-datagrid--row--height: 32px;
+    --psp-datagrid--header--background: var(--fill);
+    --psp-datagrid--header--color: var(--headline);
+    --psp-datagrid--header--font-family: var(--font);
+    --psp-datagrid--header--font-weight: 600;
+    --psp-datagrid--header--letter-spacing: 0;
+    --psp-datagrid--header--text-transform: none;
+    --psp-datagrid--pos-cell--color: var(--ok);
+    --psp-datagrid--neg-cell--color: var(--quiet);
+  }
+  #status {
+    padding: 12px 20px; border-top: 1px solid var(--hairline);
+    font-size: 13px; line-height: 1.45; color: var(--quiet); white-space: pre-wrap;
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  #status.error { color: var(--danger); }
+
+  /* 글 표 (접근성용·Perspective를 못 불러올 때 대체) */
+  .text-table { border-top: 1px solid var(--hairline); }
+  .text-table summary {
+    display: list-item; min-height: 48px; padding: 14px 20px; cursor: pointer;
+    font-size: 13px; font-weight: 600; line-height: 1.3; color: var(--headline);
+  }
+  .table-scroll { overflow-x: auto; padding: 0 20px 20px; }
+  .table-scroll table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.45; }
+  .table-scroll th, .table-scroll td {
+    padding: 8px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--hairline);
+  }
+  .table-scroll thead th { background: var(--fill); color: var(--headline); font-weight: 600; }
+  .table-scroll a { color: var(--cobalt); }
+  .table-empty { padding: 16px 20px 20px; color: var(--quiet); font-size: 13px; }
+
+  /* 상위 데일리 브리프 포털로 돌아가는 링크 */
+  .crumb {
+    display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+    margin: -10px 0 8px; color: var(--cobalt); font-size: 13px; font-weight: 600;
+    line-height: 1.3; text-decoration: none;
+  }
+  .crumb:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+  footer.foot {
+    display: grid; gap: 8px; margin-top: 20px; padding: 0 4px;
+    color: var(--quiet); font-size: 13px; line-height: 1.6;
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  footer.foot p { max-width: 92ch; }
+  footer.foot a { color: var(--cobalt); }
+
+  @media (max-width: 960px) {
+    .field.search { grid-column: span 12; }
+    .field.region, .field.emailType, .field.emailFound, .field.sort { grid-column: span 3; }
+    .field.group { grid-column: span 12; }
+    .reset { grid-column: span 12; }
+  }
+  @media (max-width: 640px) {
+    .shell { padding-top: 24px; }
+    .field.region, .field.emailType, .field.emailFound, .field.sort { grid-column: span 6; }
+    .controls { padding: 16px; }
+    .grid-head { padding: 20px 16px 12px; }
+    perspective-viewer { height: 62vh; min-height: 380px; }
+    #status { padding: 12px 16px; }
+    .text-table summary { padding: 14px 16px; }
+    .table-scroll { padding: 0 16px 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="head">
+    <a class="crumb" href="../"><span aria-hidden="true">←</span> 문화·예술·관광·MICE 인텔리전스</a>
+    <h1>전국 문화·관광재단 공개 DB</h1>
+    <p class="lede">전국 문화·관광재단 <strong>171곳</strong>의 공개 정보를 필터와 정렬로 찾아보는 대시보드예요. <strong>2026-12-25</strong> 조사 기준 스냅샷이고, 이메일 주소·전화번호 같은 개인 정보는 담지 않았어요.</p>
+  </header>
+
+  <section class="stats" aria-label="요약">
+    <article class="tile">
+      <p class="tile-label">전체 기관</p>
+      <p class="tile-value">171<span class="unit">곳</span></p>
+      <p class="tile-sub">광역 29 · 기초 135 · 허브 7</p>
+    </article>
+    <article class="tile">
+      <p class="tile-label">공개 이메일 확인</p>
+      <p class="tile-value">52<span class="unit">곳</span></p>
+      <p class="tile-sub">대표 37 · 기타 15</p>
+    </article>
+    <article class="tile">
+      <p class="tile-label">수록 지역</p>
+      <p class="tile-value">17개<span class="unit">시·도</span></p>
+      <p class="tile-sub">전국 허브 7곳 포함</p>
+    </article>
+    <article class="tile tile-live">
+      <p class="tile-label">지금 보이는 기관</p>
+      <p class="tile-value"><span id="stat-shown">171</span><span class="unit">곳</span></p>
+      <p class="tile-sub" id="stat-shown-sub">전체 171곳 · 필터 없음</p>
+    </article>
+  </section>
+
+  <section class="controls" aria-label="필터와 정렬">
+    <label class="field search">
+      <span class="field-label">기관명 검색</span>
+      <input id="search" type="search" placeholder="예: 문화재단, 관광" autocomplete="off" enterkeyhint="search">
+    </label>
+    <label class="field region">
+      <span class="field-label">지역</span>
+      <span class="select-wrap">
+        <select id="region"><option value="">전체 지역</option></select>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </label>
+    <label class="field emailType">
+      <span class="field-label">이메일 유형</span>
+      <span class="select-wrap">
+        <select id="emailType"><option value="">전체 유형</option></select>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </label>
+    <label class="field emailFound">
+      <span class="field-label">공개 이메일 확인</span>
+      <span class="select-wrap">
+        <select id="emailFound">
+          <option value="">전체</option>
+          <option value="확인">확인</option>
+          <option value="미확인">미확인</option>
+        </select>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </label>
+    <label class="field sort">
+      <span class="field-label">정렬</span>
+      <span class="select-wrap">
+        <select id="sort">
+          <option value="region_org">지역 → 기관명순</option>
+          <option value="org_asc">기관명 가나다순</option>
+          <option value="verified_desc">검증일 최신순</option>
+          <option value="email_desc">공개 이메일 확인순</option>
+          <option value="type_asc">기관 유형순</option>
+        </select>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </label>
+    <div class="field group" role="group" aria-labelledby="group-label">
+      <span class="field-label" id="group-label">구분</span>
+      <div class="chips">
+        <button type="button" class="chip" data-group="" aria-pressed="true">전체 171</button>
+        <button type="button" class="chip" data-group="광역" aria-pressed="false">광역 29</button>
+        <button type="button" class="chip" data-group="기초" aria-pressed="false">기초 135</button>
+        <button type="button" class="chip" data-group="허브" aria-pressed="false">허브 7</button>
+      </div>
+    </div>
+    <button class="reset" id="reset" type="button">초기화</button>
+  </section>
+
+  <p class="filter-line" id="active-filters" aria-live="polite"><strong>필터 없음</strong> · 정렬: 지역 → 기관명순</p>
+
+  <section class="grid-card" aria-labelledby="grid-title">
+    <div class="grid-head">
+      <h2 id="grid-title">기관 목록</h2>
+      <p class="hint">열 머리글을 눌러 정렬하거나 끌어서 고정할 수 있어요.</p>
+    </div>
+    <perspective-viewer id="viewer" theme="Pro"></perspective-viewer>
+    <div id="status" role="status" aria-live="polite">표를 준비하는 중…</div>
+
+    <details class="text-table" id="text-table">
+      <summary>같은 목록을 글 표로 보기</summary>
+      <div class="table-scroll" id="text-table-wrap"></div>
+    </details>
+  </section>
+
+  <footer class="foot">
+    <p>원본: 2026-12-25 조사한 전국 문화·관광재단 공개 DB(171행)에서 비개인 공개 컬럼 8개만 발췌했어요. 수록 컬럼: 지역 · 기관명 · 기관 유형 · 구분 · 웹사이트 · 이메일 유형 · 검증일 · 공개 이메일.</p>
+    <p>이메일 주소 · 전화번호 · 개인 이름 같은 개인 정보는 담지 않았어요. 기관 연락처는 기관 공식 사이트에서 다시 확인하세요.</p>
+    <p>Perspective v5.13.1 · Apache-2.0 · Copyright OpenJS Foundation and Perspective contributors</p>
+  </footer>
+</main>
+
+<script type="module">
+const DATA = [{"지역":"강원특별자치도","기관명":"강원관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://www.gwto.or.kr/www/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"강원문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.gwcf.or.kr/ko","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"경기관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://ggtour.or.kr/main","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"경기문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.ggcf.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경상남도","기관명":"경남관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://gnto.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"경남문화예술진흥원","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.gcaf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경상북도","기관명":"경북문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.gacf.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"경상북도문화관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://www.gtc.co.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"광주광역시","기관명":"광주관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://www.gjto.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"광주광역시","기관명":"광주문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.gjcf.or.kr/cf/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대구광역시","기관명":"대구관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://www.daegutour.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대구광역시","기관명":"대구문화예술진흥원","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.dgfca.or.kr/intro","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대전광역시","기관명":"대전관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://www.djto.kr/kor/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"대전광역시","기관명":"대전문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.dcaf.or.kr/web/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"부산광역시","기관명":"부산관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://www.bto.or.kr/kor/Main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"부산광역시","기관명":"부산문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.bscf.or.kr/index.do","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"서울관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://www.sto.or.kr/index","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"서울문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.sfac.or.kr/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"세종특별자치시","기관명":"세종시문화관광재단","기관 유형":"광역문화관광재단","구분":"광역","웹사이트":"https://www.sjcf.or.kr/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"울산광역시","기관명":"울산문화관광재단","기관 유형":"광역문화관광재단","구분":"광역","웹사이트":"https://www.uctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"인천광역시","기관명":"인천관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://www.ito.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"인천광역시","기관명":"인천문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.ifac.or.kr/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"전남관광재단","기관 유형":"광역관광재단","구분":"광역","웹사이트":"https://ijnto.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"전남문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.jncf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"전북특별자치도문화관광재단","기관 유형":"광역문화관광재단","구분":"광역","웹사이트":"https://www.jbct.or.kr/","이메일 유형":"대표","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"제주특별자치도","기관명":"제주관광공사","기관 유형":"광역관광공사","구분":"광역","웹사이트":"https://ijto.or.kr/korean/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"제주특별자치도","기관명":"제주문화예술재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.jfac.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"충남문화관광재단","기관 유형":"광역문화관광재단","구분":"광역","웹사이트":"https://www.cacf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청북도","기관명":"충북문화재단","기관 유형":"광역문화재단","구분":"광역","웹사이트":"https://www.cbfc.or.kr/home/intro.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"강릉문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gncaf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"동해문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"http://dctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"삼척관광문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.stcf.or.kr/main.web","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"속초문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"http://www.sokchocf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"양구문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://ygcf.or.kr/Home/index","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"양양문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.yycf.or.kr/contents/main.html","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"영월문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.ywcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"원주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.wcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"인제군문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.injeart.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"정선아리랑문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.jacf.or.kr/jacf/index.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"철원문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://gcwcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"춘천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://cccf.or.kr/home","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"태백문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://tbcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"홍천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.hccf.or.kr/Home/index","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"강원특별자치도","기관명":"화천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://hcinjae.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"강원특별자치도","기관명":"횡성문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.hscf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"가평문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gcwf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"고양문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.artgy.or.kr/","이메일 유형":"대표","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"경기도","기관명":"과천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gcart.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"광명문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gmcf.or.kr/Main/Index","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"광주시문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.nsart.or.kr/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"구리문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.guriart.or.kr/login/mainPage.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"군포문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gunpocf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"김포문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gcf.or.kr/main/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"남양주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.nyjcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"부천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.bcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"성남문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.snart.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"수원문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.swcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"안산문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.ansanart.com/web/main/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"안양문화예술재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://ayac.or.kr/base/main/view","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"양평문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://ypcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"여주세종문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.yjcf.or.kr/yjcf","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"연천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ycyc.or.kr/","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경기도","기관명":"오산문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.osan.go.kr/intro.jsp","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"용인문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.yicf.or.kr/mainPage.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"의정부문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.uac.or.kr/mobile/login.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"이천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.artic.or.kr/base/main/view","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"파주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.pajucf.or.kr/main/main.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"평택시문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.pccf.or.kr/main.do","이메일 유형":"기타","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"경기도","기관명":"포천문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://pcfac.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"하남문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.hnart.or.kr/artcenter/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경기도","기관명":"화성시문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.hcf.or.kr/hcf/1","이메일 유형":"대표","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"경상남도","기관명":"거제시문화예술재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.geojeart.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"거창문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gccf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"고성문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://goseongcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"김해문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ghct.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"남해군관광문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.namhaetour.org/main.web","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"밀양문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.mycf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"사천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.sccf.or.kr/","이메일 유형":"대표","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"경상남도","기관명":"산청문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://sftf.scherb.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"양산문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ycf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"진주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://jjct.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"창원문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.cwcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상남도","기관명":"통영문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://tyhansancf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경상북도","기관명":"경산문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://gsctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"경주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.garts.kr/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"경상북도","기관명":"고령문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://grctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"구미문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://gucf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"군위문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://gunwi3964.org/gunwi3964/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"봉화축제관광재단","기관 유형":"기초관광재단","구분":"기초","웹사이트":"https://bhftf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"영덕문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.ydct.org/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"영주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"http://www.yctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"예천문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://yctf.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"울릉우산국문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://ullcultural.imweb.me/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"청도우리정신문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.cdws.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"청송문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.cctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"칠곡문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.chilgokctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"포항문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://phcf.or.kr/phcf/index.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"경상북도","기관명":"한국정신문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.kfce.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"대구광역시","기관명":"달서문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.dscf.or.kr/main/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대구광역시","기관명":"달성문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.dsart.or.kr/index.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대구광역시","기관명":"대구동구문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.dgdgcf.or.kr/front/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"대구광역시","기관명":"수성문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.sscf.or.kr/pages/index.htm","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"대구광역시","기관명":"행복북구문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.hbcf.or.kr/front/index.php","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"부산광역시","기관명":"금정문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gjfac.org/gjfac/main.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"부산광역시","기관명":"부산진문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.bsjincf.or.kr/index.asp","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"강남문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gangnam.go.kr/office/gfac/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"강동문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gdfac.or.kr/home/ko/main","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"강북문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.gbcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"관악문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://gfac.or.kr/site/main/home","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"광진문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.naruart.or.kr/","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"구로문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.guroartsvalley.or.kr/user/home.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"금천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://gcfac.or.kr/mpage","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"노원문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.nowonarts.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"도봉문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.dbfac.or.kr/front/main.do","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"동대문문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://ddmac.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"동작문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.idfac.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"마포문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.mfac.or.kr/","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"서초문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.seochocf.or.kr/site/main/home","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"성동문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.sdfac.or.kr/","이메일 유형":"대표","검증일":"2026-12-23","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"성북문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.sbculture.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"송파문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.songpafac.or.kr/home.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"양천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://yfac.kr/main/main.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"영등포문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ydpcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"은평문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.efac.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"서울특별시","기관명":"종로문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.jfac.or.kr/site/main/home","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"서울특별시","기관명":"중랑문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.jnfac.or.kr/not-supported.html","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"울산광역시","기관명":"고래문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.uwcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"울산광역시","기관명":"울주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ucf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"인천광역시","기관명":"남동문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.namdongcf.or.kr/user/index.php","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"인천광역시","기관명":"연수문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.ysfac.or.kr/user/index.php","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"인천광역시","기관명":"인천서구문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://www.iscf.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"인천광역시","기관명":"인천시부평구문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.bpcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"강진군문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.gangjin.or.kr/gctf.do","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"나주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.njcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"담양군문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.damyangcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"목포문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.mpcf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전라남도","기관명":"보성문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.cbcf.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"순천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.cfsc.or.kr/","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전라남도","기관명":"영암문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://yacf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"완도문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://wando.kccf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"장흥문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.jhctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"함평축제관광재단","기관 유형":"기초관광재단","구분":"기초","웹사이트":"https://www.hpftf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"해남문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.haenamct.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전라남도","기관명":"화순군문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.hfct.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"고창문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"http://gctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"군산문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://gunsancf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"부안군문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.bacf.or.kr/base/main/view","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"완주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://wfac.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"익산문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.ictf.or.kr/2022/inner.php?sMenu=main","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전북특별자치도","기관명":"전주문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.jjcf.or.kr/main/inner.php?sMenu=main","이메일 유형":"기타","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"충청남도","기관명":"계룡시문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.gcfct.org/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"공주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.gongjucf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"논산문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.nonsan.go.kr/cntf/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"당진문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.dangjinart.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"서산문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://seosancf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"충청남도","기관명":"서천문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://www.seocheonctf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"아산문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://culture.asan.go.kr/_culture/new/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"충청남도","기관명":"천안문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"http://hub.cfac.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청남도","기관명":"홍주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://hongju.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청북도","기관명":"영동축제관광재단","기관 유형":"기초관광재단","구분":"기초","웹사이트":"http://www.ydft.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청북도","기관명":"제천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.jccf.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"충청북도","기관명":"진천문화재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://jinculture.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청북도","기관명":"청주시문화산업진흥재단","기관 유형":"기초문화재단","구분":"기초","웹사이트":"https://www.cjculture.org/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"충청북도","기관명":"충주문화관광재단","기관 유형":"기초문화관광재단","구분":"기초","웹사이트":"https://cjcf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전국","기관명":"전국지역문화재단연합회","기관 유형":"허브(협회·네트워크)","구분":"허브","웹사이트":"https://www.ancf.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전국","기관명":"지역문화진흥원","기관 유형":"허브(공공기관)","구분":"허브","웹사이트":"https://www.rcs.or.kr/home/kor/main.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전국","기관명":"한국관광공사","기관 유형":"허브(공공기관)","구분":"허브","웹사이트":"https://knto.or.kr/index","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전국","기관명":"한국광역문화재단연합회","기관 유형":"허브(협회·네트워크)","구분":"허브","웹사이트":"https://nafac.or.kr/","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전국","기관명":"한국문화예술교육진흥원","기관 유형":"허브(공공기관)","구분":"허브","웹사이트":"https://arte.or.kr/index.do","이메일 유형":"대표","검증일":"2026-12-25","공개 이메일":"확인"},{"지역":"전국","기관명":"한국문화예술위원회","기관 유형":"허브(공공기관)","구분":"허브","웹사이트":"https://www.arko.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"},{"지역":"전국","기관명":"한국문화예술회관연합회","기관 유형":"허브(협회·네트워크)","구분":"허브","웹사이트":"https://www.kocaca.or.kr/","이메일 유형":"미확인","검증일":"","공개 이메일":"미확인"}];
+const TABLE = 'foundations';
+const COLS = ['지역', '기관명', '기관 유형', '구분', '이메일 유형', '검증일', '공개 이메일', '웹사이트'];
+const SORTS = {
+  region_org: [['지역', 'asc'], ['기관명', 'asc']],
+  org_asc: [['기관명', 'asc']],
+  verified_desc: [['검증일', 'desc'], ['기관명', 'asc']],
+  email_desc: [['공개 이메일', 'desc'], ['지역', 'asc'], ['기관명', 'asc']],
+  type_asc: [['기관 유형', 'asc'], ['기관명', 'asc']]
+};
+const SORT_LABELS = {
+  region_org: '지역 → 기관명순', org_asc: '기관명 가나다순', verified_desc: '검증일 최신순',
+  email_desc: '공개 이메일 확인순', type_asc: '기관 유형순'
+};
+
+const $ = (id) => document.getElementById(id);
+const statusEl = $('status'), viewer = $('viewer');
+const state = { q: '', region: '', group: '', emailType: '', emailFound: '', sortKey: 'region_org' };
+let client = null, table = null, applySeq = 0, debounceTimer = null, ready = false;
+let detailsRendered = false;
+
+const fmt = (n) => Number(n).toLocaleString('ko-KR');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function setStatus(text, isError) {
+  statusEl.textContent = text;
+  statusEl.classList.toggle('error', !!isError);
+}
+
+function fillSelect(id, values) {
+  const sel = $(id);
+  for (const v of values) {
+    const opt = document.createElement('option');
+    opt.value = v; opt.textContent = v;
+    sel.appendChild(opt);
+  }
+}
+
+fillSelect('region', Array.from(new Set(DATA.map(d => d['지역']))).sort((a, b) => a.localeCompare(b, 'ko')));
+fillSelect('emailType', ['대표', '기타', '미확인']);
+
+function buildFilter() {
+  const filter = [];
+  const q = state.q.trim();
+  if (q) filter.push(['기관명', 'contains', q]);
+  if (state.region) filter.push(['지역', '==', state.region]);
+  if (state.group) filter.push(['구분', '==', state.group]);
+  if (state.emailType) filter.push(['이메일 유형', '==', state.emailType]);
+  if (state.emailFound) filter.push(['공개 이메일', '==', state.emailFound]);
+  return filter;
+}
+
+function describeState(filter) {
+  const parts = [];
+  if (filter.length === 0) parts.push('필터 없음');
+  for (const [col, op, val] of filter) {
+    if (col === '기관명') parts.push(`기관명에 “${esc(val)}” 포함`);
+    else if (col === '공개 이메일') parts.push(val === '확인' ? '공개 이메일 확인' : '공개 이메일 미확인');
+    else parts.push(`${esc(col)}=${esc(val)}`);
+  }
+  return `<strong>${parts.join(' · ')}</strong> · 정렬: ${esc(SORT_LABELS[state.sortKey])}`;
+}
+
+function setShown(count) {
+  $('stat-shown').textContent = fmt(count);
+  const note = [];
+  note.push(count === DATA.length ? '필터 없음' : `전체 ${fmt(DATA.length)}곳 중`);
+  $('stat-shown-sub').textContent = count === DATA.length ? `전체 ${fmt(DATA.length)}곳 · 필터 없음` : note[0];
+}
+
+async function applyFilters() {
+  const filter = buildFilter();
+  $('active-filters').innerHTML = describeState(filter);
+  if (detailsRendered) renderTextTable();
+  if (!ready) {
+    if (window.__tableReady === false) setShown(rowsForText().length);
+    return;
+  }
+  const seq = ++applySeq;
+  try {
+    await viewer.restore({
+      table: TABLE,
+      title: '전국 문화·관광재단 공개 DB',
+      plugin: 'Datagrid',
+      columns: COLS,
+      filter,
+      sort: SORTS[state.sortKey],
+      settings: false
+    });
+    if (seq !== applySeq) return;
+    const view = await table.view({ filter, columns: ['기관명'] });
+    const rows = await view.to_json();
+    await view.delete();
+    if (seq !== applySeq) return;
+    setShown(rows.length);
+  } catch (err) {
+    console.error(err);
+    setStatus('필터 적용 오류: ' + (err && err.message ? err.message : String(err)), true);
+  }
+}
+
+function scheduleApply(ms = 0) {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => { applyFilters(); }, ms);
+}
+
+$('search').addEventListener('input', () => { state.q = $('search').value; scheduleApply(180); });
+$('region').addEventListener('change', () => { state.region = $('region').value; scheduleApply(0); });
+$('emailType').addEventListener('change', () => { state.emailType = $('emailType').value; scheduleApply(0); });
+$('emailFound').addEventListener('change', () => { state.emailFound = $('emailFound').value; scheduleApply(0); });
+$('sort').addEventListener('change', () => { state.sortKey = $('sort').value; scheduleApply(0); });
+
+for (const chip of document.querySelectorAll('.chip')) {
+  chip.addEventListener('click', () => {
+    state.group = chip.dataset.group || '';
+    for (const c of document.querySelectorAll('.chip')) c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    scheduleApply(0);
+  });
+}
+
+$('reset').addEventListener('click', () => {
+  state.q = ''; state.region = ''; state.group = ''; state.emailType = ''; state.emailFound = ''; state.sortKey = 'region_org';
+  $('search').value = ''; $('region').value = ''; $('emailType').value = ''; $('emailFound').value = ''; $('sort').value = 'region_org';
+  for (const c of document.querySelectorAll('.chip')) c.setAttribute('aria-pressed', c.dataset.group === '' ? 'true' : 'false');
+  scheduleApply(0);
+});
+
+/* 글 표(접근성용, Perspective 대체) */
+function keyCompare(a, b, key) {
+  if (key === '검증일') { const x = a['검증일'] || '', y = b['검증일'] || ''; return x < y ? -1 : x > y ? 1 : 0; }
+  return String(a[key]).localeCompare(String(b[key]), 'ko');
+}
+
+function rowsForText() {
+  const q = state.q.trim().toLowerCase();
+  const rows = DATA.filter((d) =>
+    (!q || String(d['기관명']).toLowerCase().includes(q)) &&
+    (!state.region || d['지역'] === state.region) &&
+    (!state.group || d['구분'] === state.group) &&
+    (!state.emailType || d['이메일 유형'] === state.emailType) &&
+    (!state.emailFound || d['공개 이메일'] === state.emailFound));
+  const spec = SORTS[state.sortKey];
+  rows.sort((a, b) => {
+    for (const [key, dir] of spec) {
+      const c = keyCompare(a, b, key);
+      if (c !== 0) return dir === 'desc' ? -c : c;
+    }
+    return 0;
+  });
+  return rows;
+}
+
+function renderTextTable() {
+  detailsRendered = true;
+  const wrap = $('text-table-wrap');
+  const rows = rowsForText();
+  if (rows.length === 0) {
+    wrap.innerHTML = '<p class="table-empty">조건에 맞는 기관이 없어요. 필터를 지우거나 다른 검색어를 넣어 보세요.</p>';
+    return;
+  }
+  const head = '<tr>' + COLS.map((c) => `<th scope="col">${esc(c)}</th>`).join('') + '</tr>';
+  const body = rows.map((d) => '<tr>' + COLS.map((c) => {
+    if (c === '웹사이트') {
+      const href = esc(d[c]);
+      return `<td><a href="${href}" target="_blank" rel="noopener noreferrer">사이트 열기</a></td>`;
+    }
+    if (c === '공개 이메일') return `<td>${esc(d[c])}</td>`;
+    if (c === '검증일') return `<td>${esc(d[c] || '미확인')}</td>`;
+    return `<td>${esc(d[c])}</td>`;
+  }).join('') + '</tr>').join('');
+  wrap.innerHTML = `<table aria-label="전국 문화·관광재단 공개 DB ${rows.length}곳"><thead>${head}</thead><tbody>${body}</tbody></table>`;
+}
+
+$('text-table').addEventListener('toggle', () => {
+  if ($('text-table').open && !detailsRendered) renderTextTable();
+});
+
+/* Perspective 로드 */
+try {
+  setStatus('Perspective CDN을 불러오는 중…');
+  await import("https://cdn.jsdelivr.net/npm/@perspective-dev/viewer@5.13.1/dist/cdn/perspective-viewer.js");
+  await import("https://cdn.jsdelivr.net/npm/@perspective-dev/viewer-datagrid@5.13.1/dist/cdn/perspective-viewer-datagrid.js");
+  const { default: perspective } = await import("https://cdn.jsdelivr.net/npm/@perspective-dev/client@5.13.1/dist/cdn/perspective.js");
+
+  setStatus('WASM 엔진을 준비하는 중…');
+  client = await perspective.worker();
+  table = await client.table(DATA, { name: TABLE });
+  await viewer.load(client);
+  ready = true;
+  await applyFilters();
+  setStatus(`준비됐어요 · ${fmt(DATA.length)}곳 · 필터와 정렬은 서버가 아니라 이 브라우저 안에서 처리돼요.`);
+  window.__tableReady = true;
+} catch (err) {
+  console.error(err);
+  window.__tableReady = false;
+  viewer.hidden = true;
+  setStatus('Perspective를 불러오지 못했어요: ' + (err && err.message ? err.message : String(err)) +
+    '\n네트워크가 막힌 곳에서는 CDN을 못 쓰니, 아래 글 표를 열어 같은 목록을 볼 수 있어요.', true);
+  $('text-table').open = true;
+  renderTextTable();
+  setShown(rowsForText().length);
+}
+</script>
+</body>
+</html>

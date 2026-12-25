@@ -39,6 +39,9 @@ a{color:inherit;}
 .brand-sub{font-size:10.5px;letter-spacing:.16em;color:var(--muted);font-weight:600;margin-top:2px;}
 .top-meta{text-align:right;font-size:12.5px;color:var(--muted);line-height:1.5;}
 .top-meta b{color:var(--navy);font-weight:700;}
+.top-nav{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;}
+.top-link{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--navy);border:1px solid var(--line);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap;}
+.top-link:hover{background:#e8edf5;border-color:#c7d2e2;}
 .hero{background:linear-gradient(180deg,#ffffff 0%,#f7f9fc 100%);border-bottom:1px solid var(--line);}
 .hero-in{padding:46px 0 38px;display:grid;grid-template-columns:1.55fr .9fr;gap:40px;align-items:end;}
 .eyebrow{font-size:11px;letter-spacing:.18em;font-weight:700;color:var(--gold);margin-bottom:14px;}
@@ -216,7 +219,8 @@ footer .f-lead{font-size:12.5px;color:#a9b7cc;margin:0 0 20px;}
   h1{font-size:28px;}
   .hero-sub{font-size:15px;}
   .topbar-in{padding:12px 0;}
-  .top-meta{text-align:left;}
+  .top-meta{text-align:left;order:3;}
+  .top-nav{order:2;width:100%;justify-content:flex-start;}
   .brand-title{font-size:16px;}
   .brand-sub{letter-spacing:.06em;font-size:9.5px;}
   .eyebrow{letter-spacing:.1em;font-size:10px;}
@@ -250,7 +254,10 @@ footer .f-lead{font-size:12.5px;color:#a9b7cc;margin:0 0 20px;}
         <div class="brand-sub">VOL. 03 · 2026.12.25 (금) · DAILY INTELLIGENCE BRIEF</div>
       </div>
     </div>
-    <a class="top-pill" href="#feature">✦ 특집 · 제2차 공공기관 지방이전 배치</a>
+    <nav class="top-nav" aria-label="바로가기">
+      <a class="top-pill" href="#feature">✦ 특집 · 제2차 공공기관 지방이전 배치</a>
+      <a class="top-link" href="foundations/">전국 재단 171곳</a>
+    </nav>
     <div class="top-meta">
       발행인 <b>KAIROS</b> · 《문화재단 사람들》 · 2026.12.25 (금) 13:44 기준<br>
       Google Alerts 모니터링 · 12.24 13:45 ~ 12.25 13:41
