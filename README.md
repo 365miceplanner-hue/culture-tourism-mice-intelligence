@@ -31,6 +31,8 @@ assets/og_cover.png   소셜 공유 커버 (1640×924)
 assets/banner_axis_{a,b,c,d}.webp  4개 축 상단 와이드 배너 (1200×320, WebP, lazy-load)
 assets/top3_{1,2,3}.webp           TOP 3 카드 대표 이미지 (640×360, WebP, lazy-load)
 assets/relocation_20261223_p3.webp  특집 · 제2차 공공기관 지방이전 지역별 배치 인포그래픽 (1200×1719, WebP, lazy-load)
+foundations/          전국 문화·관광재단 공개 DB 171곳 (정적 1파일 대시보드)
+treasures/            데이터 보물함 6곳 — 실측 KPI 카드 · ‘오늘 쓸 근거 vs 다음 달 트렌드’ 비교 · 카드뉴스 10장 갤러리 (index.html · data.json · slides/)
 robots.txt · sitemap.xml
 ```
 
@@ -64,4 +66,5 @@ python3 build_brief.py             # brief.template.html
 LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu:/workspace/.libs/lib/x86_64-linux-gnu \
   FONTCONFIG_FILE=/workspace/fonts/fonts-brief.conf python3 make_brief_pdf.py
 python3 publish_site.py            # site/ 로 동기화 + commit + push
+python3 update_treasures.py --push # 데이터 보물함 6곳: 한국은행 스냅샷 실측 + 6곳 연결 점검 → treasures/ 재빌드·커밋·푸시
 ```
