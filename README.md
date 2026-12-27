@@ -33,6 +33,8 @@ assets/top3_{1,2,3}.webp           TOP 3 카드 대표 이미지 (640×360, WebP
 assets/relocation_20261223_p3.webp  특집 · 제2차 공공기관 지방이전 지역별 배치 인포그래픽 (1200×1719, WebP, lazy-load)
 foundations/          전국 문화·관광재단 공개 DB 171곳 (정적 1파일 대시보드)
 treasures/            데이터 보물함 6곳 — 실측 KPI 카드 · ‘오늘 쓸 근거 vs 다음 달 트렌드’ 비교 · 카드뉴스 10장 갤러리 (index.html · data.json · slides/)
+archive/              지난 호 아카이브 — VOL. 01~ 누적 선별 기사(호수별·4축별·키워드 검색, 호수별 PDF 링크). index.html · archive.json
+data/archive/         일자별 선별 기사 원본 JSON (<YYYY-MM-DD>.json = VOL. NN)
 robots.txt · sitemap.xml
 ```
 
@@ -47,7 +49,7 @@ robots.txt · sitemap.xml
 ① Gmail Google Alerts 읽기 전용 수집 (gog --readonly gmail messages search, --include-body)
 ② 파싱: 제목 · 언론사 · 원문 URL · 발행시각 · 스니펫
 ③ 정제: URL 정규화 중복 제거 → 노이즈 제외 → 4개 축 분류 → 축별 9건 선별
-④ 포털 재빌드 (build_portal.py → embed_portal_fonts.py → index.html)
+④ 포털 재빌드 (build_portal.py → embed_portal_fonts.py → index.html → build_archive.py → archive/index.html)
 ⑤ 이 저장소에 commit & push → GitHub Pages 자동 반영
 [매주 월요일]
 ⑥ 주간 브리프 PDF 2쪽 생성 (make_brief_pdf.py) → briefs/YYYY-MM-DD-vol01.pdf 게시
@@ -62,6 +64,7 @@ robots.txt · sitemap.xml
 cd work/intelligence-hub
 python3 build_portal.py            # data_articles.json + top3.json + issue.json -> index.template.html
 python3 embed_portal_fonts.py      # Pretendard 서브셋 woff2 내장 -> index.html
+python3 build_archive.py           # data/archive/*.json 전체 -> archive.json + archive.html (지난 호 아카이브)
 python3 build_brief.py             # brief.template.html
 LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu:/workspace/.libs/lib/x86_64-linux-gnu \
   FONTCONFIG_FILE=/workspace/fonts/fonts-brief.conf python3 make_brief_pdf.py
