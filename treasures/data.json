@@ -3,8 +3,8 @@
   "title": "데이터 보물함 6곳",
   "brand": "문화·예술·관광·MICE 인텔리전스",
   "edition": "2026.12.27 (일)",
-  "as_of": "2026-12-28 07:23 KST",
-  "as_of_short": "2026.12.28 (월) 07:23 KST",
+  "as_of": "2026-12-28 13:44 KST",
+  "as_of_short": "2026.12.28 (월) 13:44 KST",
   "canonical": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/treasures/",
   "home": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
   "publisher": "KAIROS",
@@ -57,7 +57,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     }
    }
@@ -106,7 +106,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     }
    }
@@ -162,13 +162,13 @@
     "alt": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     },
     "stat": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": "Remote end closed connection without response"
     }
    }
@@ -221,13 +221,13 @@
     "g2b": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     },
     "lofin": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": "<urlopen error timed out>"
     }
    }
@@ -277,7 +277,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     }
    }
@@ -291,7 +291,7 @@
    "accent": "#0c1a33",
    "url": "https://snapshot.bok.or.kr/",
    "url_label": "snapshot.bok.or.kr",
-   "measured_at": "2026-12-28 07:23 KST",
+   "measured_at": "2026-12-28 13:44 KST",
    "status": "ok",
    "status_label": "실측",
    "kpis": [],
@@ -313,7 +313,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-28 07:23 KST",
+     "checked_at": "2026-12-28 13:44 KST",
      "error": ""
     }
    }
@@ -322,17 +322,17 @@
  "bok": {
   "status": "ok",
   "source": "한국은행 ECOS · snapshot.bok.or.kr 공개 API (/api/chart/getChart)",
-  "fetched_at": "2026-12-28 07:23 KST",
-  "last_ok_at": "2026-12-28 07:23 KST",
+  "fetched_at": "2026-12-28 13:44 KST",
+  "last_ok_at": "2026-12-28 13:44 KST",
   "error": "",
   "items": [
    {
     "key": "usdkrw",
     "label": "원/달러 환율 (종가)",
-    "value": "1,335.4",
+    "value": "1,334.1",
     "unit": "원",
-    "date": "2026-12-24",
-    "sub": "원/100엔 824.98 · 원/위안 199.79 · 같은 날"
+    "date": "2026-12-25",
+    "sub": "원/100엔 824.92 · 원/위안 199.79 · 같은 날"
    },
    {
     "key": "base_rate",
@@ -340,7 +340,7 @@
     "value": "3.25",
     "unit": "%",
     "date": "2026-12-25",
-    "sub": "콜금리(익일물) 3.277% (12.23)"
+    "sub": "콜금리(익일물) 3.267% (12.24)"
    },
    {
     "key": "cpi",
