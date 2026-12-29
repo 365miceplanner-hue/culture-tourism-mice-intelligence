@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "데이터 보물함 6곳",
+  "title": "데이터 보물함 7곳",
   "brand": "문화·예술·관광·MICE 인텔리전스",
-  "edition": "2026.12.27 (일)",
-  "as_of": "2026-12-29 07:23 KST",
-  "as_of_short": "2026.12.29 (화) 07:23 KST",
+  "edition": "2026.12.29 (화)",
+  "as_of": "2026-12-29 11:26 KST",
+  "as_of_short": "2026.12.29 (화) 11:26 KST",
   "canonical": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/treasures/",
   "home": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
   "publisher": "KAIROS",
@@ -57,7 +57,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     }
    }
@@ -106,7 +106,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     }
    }
@@ -162,13 +162,13 @@
     "alt": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     },
     "stat": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": "Remote end closed connection without response"
     }
    }
@@ -221,13 +221,13 @@
     "g2b": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     },
     "lofin": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": "<urlopen error timed out>"
     }
    }
@@ -237,11 +237,11 @@
    "id": "kcti",
    "name": "KCTI 한국문화관광연구원",
    "org": "한국문화관광연구원",
-   "role": "연구보고서 · 국제관광동향",
+   "role": "연구보고서 · 정기간행물 · 동향 · TOURGO",
    "accent": "#b48a2c",
    "url": "https://www.kcti.re.kr/web/user/main.do",
    "url_label": "kcti.re.kr",
-   "measured_at": "2026-12-27 17:46 KST",
+   "measured_at": "2026-12-29 11:14 KST",
    "status": "ok",
    "status_label": "실측",
    "kpis": [
@@ -249,38 +249,165 @@
      "label": "연구보고서 전체",
      "value": "1,468",
      "unit": "건",
-     "sub": "KCTI 발간물 > 연구보고서 (12/27 17:46)"
+     "sub": "KCTI 발간물 > 연구보고서 (12/29 11:14)"
     },
     {
-     "label": "최신 연구보고서",
-     "value": "6",
-     "unit": "편",
-     "sub": "2026-11-26 4편 · 2026-11-06 2편"
+     "label": "문화관광동향 전체 (국제관광동향 포함)",
+     "value": "989",
+     "unit": "건",
+     "sub": "최신 「2026년 11월 문화체육관광 월간동향」(12-11) · 「국제관광동향 제11호」(12-04)"
     }
    ],
    "more": [
-    "관광숙박업 외국인력 고용여건 개선 방안 (관광·수시과제, 11-26) · 한지 수요 활성화 방안 연구 (문화·현안과제, 11-26)",
-    "지역의 가치와 지속가능성을 위한 문화의 역할 (문화·특별과제, 11-26) · K-뷰티 관광 현황 및 정책 추진 방안 (관광·정책과제, 11-06)",
-    "「[국제관광동향 2026년 제11호] 2027년 국제관광 트렌드 전망 분석」 (2026-12-04) · 「2026년 11월 문화체육관광 월간동향」 (2026-12-14)"
+    "웹저널 KCTI 인사이트 295건 (최신 vol.15 시설조성 및 개발, 11-30) · 한국관광정책 86건 (제105호 가을호, 09-30) · 문화정책논총 631건",
+    "보도자료 616건 (최신 12-22) · KCTI 인포그래픽스 270건 (최신 12-17: 새로워진 관광지식정보시스템)",
+    "최신 연구보고서 6편 (11-26 4편 · 11-06 2편) — 관광숙박업 외국인력 고용여건 개선 방안 · 한지 수요 활성화 방안 연구 등",
+    "관광지식정보시스템 TOURGO(know.tour.go.kr) — 한눈에 보는 관광통계 · 투어고인사이트 · 국내·국외 연구보고서 · 정기간행물 · 국내관광정책 · 세계관광정책"
    ],
-   "how": "'KCTI 발간물 > 연구보고서'를 최신 발간순으로 훑고, 홈 '문화관광동향'에서 「국제관광동향」을 먼저 봅니다. 정책 근거·해외 사례를 한글로 가장 빨리 읽는 창구입니다.",
-   "menu": "홈 > KCTI 발간물 > 연구보고서 · 홈 > 문화관광동향",
-   "note": "KCTI data 지표는 9월·8월 기준(예: 생산자물가지수 116.8, +2.6%) — 기준월을 함께 적습니다",
+   "how": "'KCTI 발간물 > 연구보고서'와 '문화관광동향'으로 정책 근거·해외 사례를 먼저 잡고, 통계 원자료는 관광지식정보시스템(TOURGO) '한눈에 보는 관광통계'에서 확인합니다. 웹저널 KCTI 인사이트·한국관광정책은 주제별 해설용입니다.",
+   "menu": "kcti.re.kr > KCTI 발간물 > 연구보고서 · 문화관광동향 · KCTI 인사이트 · 한국관광정책 · 문화정책논총 / KCTI 소식 > 보도자료 / know.tour.go.kr > 한눈에 보는 관광통계",
+   "note": "관광지식정보시스템은 2026-12-17 개편(TOURGO) — 주소는 know.tour.go.kr 그대로 · KCTI data 지표는 기준월을 함께 적습니다",
    "reach_targets": [
     {
      "key": "main",
      "label": "KCTI",
      "url": "https://www.kcti.re.kr/web/user/main.do"
+    },
+    {
+     "key": "reports",
+     "label": "연구보고서",
+     "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=2"
+    },
+    {
+     "key": "trends",
+     "label": "문화관광동향",
+     "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=34"
+    },
+    {
+     "key": "tourgo",
+     "label": "TOURGO",
+     "url": "https://know.tour.go.kr/"
+    },
+    {
+     "key": "data",
+     "label": "KCTI data",
+     "url": "https://data.kcti.re.kr/"
     }
    ],
    "reach": {
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "reports": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "trends": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "tourgo": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "data": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     }
-   }
+   },
+   "links": [
+    {
+     "group": "KCTI 발간물",
+     "items": [
+      {
+       "label": "연구보고서",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=2"
+      },
+      {
+       "label": "웹저널 KCTI 인사이트",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=4"
+      },
+      {
+       "label": "한국관광정책",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=13"
+      },
+      {
+       "label": "문화정책논총",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=12"
+      },
+      {
+       "label": "문화관광동향 · 국제관광동향",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=34"
+      }
+     ]
+    },
+    {
+     "group": "KCTI 소식",
+     "items": [
+      {
+       "label": "보도자료",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=17"
+      },
+      {
+       "label": "KCTI 인포그래픽스",
+       "url": "https://www.kcti.re.kr/web/board/boardContentsListPage.do?board_id=14"
+      }
+     ]
+    },
+    {
+     "group": "관광지식정보시스템 TOURGO",
+     "items": [
+      {
+       "label": "한눈에 보는 관광통계",
+       "url": "https://know.tour.go.kr/stat/tourStatKeyIndicator_2026.do"
+      },
+      {
+       "label": "투어고인사이트",
+       "url": "https://know.tour.go.kr/ptourknow/tourInsight/tourInsightList.do"
+      },
+      {
+       "label": "국내연구보고서",
+       "url": "https://know.tour.go.kr/ptourknow/knowplus/kcti/list19Re.do"
+      },
+      {
+       "label": "국외연구보고서",
+       "url": "https://know.tour.go.kr/ptourknow/knowplus/inter/list19Re.do"
+      },
+      {
+       "label": "정기간행물",
+       "url": "https://know.tour.go.kr/ptourknow/knowplus/kChannel/kChannelPeriod/kChannelPeriodList19Re.do"
+      },
+      {
+       "label": "국내관광정책",
+       "url": "https://know.tour.go.kr/ptourknow/tourismPolicyFocus/policyNation/policyNationList19Re.do"
+      },
+      {
+       "label": "세계관광정책",
+       "url": "https://know.tour.go.kr/ptourknow/tourismPolicyFocus/policyWorld/policyWorldList19Re.do"
+      }
+     ]
+    },
+    {
+     "group": "데이터",
+     "items": [
+      {
+       "label": "KCTI data",
+       "url": "https://data.kcti.re.kr/"
+      }
+     ]
+    }
+   ]
   },
   {
    "no": 6,
@@ -291,7 +418,7 @@
    "accent": "#0c1a33",
    "url": "https://snapshot.bok.or.kr/",
    "url_label": "snapshot.bok.or.kr",
-   "measured_at": "2026-12-29 07:23 KST",
+   "measured_at": "2026-12-29 11:26 KST",
    "status": "ok",
    "status_label": "실측",
    "kpis": [],
@@ -313,17 +440,172 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 07:23 KST",
+     "checked_at": "2026-12-29 11:26 KST",
      "error": ""
     }
    }
+  },
+  {
+   "no": 7,
+   "id": "touraz",
+   "name": "한국관광산업포털 투어라즈",
+   "org": "한국관광공사",
+   "role": "관광기업 지원사업 · 공고·공모 · 산업동향",
+   "accent": "#2f6f8f",
+   "url": "https://touraz.kr/",
+   "url_label": "touraz.kr",
+   "measured_at": "2026-12-29 11:15 KST",
+   "status": "ok",
+   "status_label": "실측",
+   "kpis": [
+    {
+     "label": "공고·공모 전체 (공사 + 유관기관)",
+     "value": "954",
+     "unit": "건",
+     "sub": "투어라즈 공고·공모 목록 (12/29 11:15)"
+    },
+    {
+     "label": "관광기업지원센터 입주공간",
+     "value": "33",
+     "unit": "실",
+     "sub": "서울센터 7~10층 · 4·6·10·15인실 · 입주 2년(1+1)"
+    }
+   ],
+   "more": [
+    "진행 공모 — 「2027년도 지역관광추진조직(DMO) 육성 지원 사업자 공모」(신청 12-17~2027-01-08 · 지역관광협력팀) · 「2027년 관광교통 촉진지역」 공모사업(11-30~12-31)",
+    "입찰공고 — 「[사전규격] 2027 MICE 참가자 조사 용역」(등록 12-29 · 마감 2027-01-01) · 「[용역] 2027 VISITKOREA 얼라이언스 운영」(등록 12-28 · 마감 2027-01-12)",
+    "지역 관광기업지원센터 8곳 — 인천 · 대전·세종 · 전북 · 광주 · 경북 · 울산 · 부산 · 경남",
+    "기업 상담 02-729-9454 (월~금 09:00~18:00) · 카카오톡 채널 '관광기업지원센터'"
+   ],
+   "how": "'사업·공모 > 공고·공모'를 마감 임박순으로 보고, '사업소개'에서 관심사업을 즐겨찾기(★)에 담아 두면 진행 공모 안내를 받습니다. 산업동향(보고서·관광통계·뉴스레터)은 관광산업 인사이트용입니다.",
+   "menu": "홈 > 사업·공모 > 공고·공모 · 사업소개 · 입찰공고 · 사업소식 / 산업동향 > 관광통계 · 보고서 · 뉴스레터 / 기업 네트워크 > 관광기업지원센터",
+   "note": "공모 신청 시 기업등록(KoDATA) 최대 1주일 소요 · 로그인 후 60분 자동 로그아웃 · 공고·공모 목록은 공공데이터로 개방",
+   "reach_targets": [
+    {
+     "key": "main",
+     "label": "투어라즈",
+     "url": "https://touraz.kr/"
+    },
+    {
+     "key": "announce",
+     "label": "공고·공모",
+     "url": "https://touraz.kr/announcementList"
+    },
+    {
+     "key": "tender",
+     "label": "입찰공고",
+     "url": "https://touraz.kr/publicTenderList"
+    }
+   ],
+   "reach": {
+    "main": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "announce": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    },
+    "tender": {
+     "ok": true,
+     "http": 200,
+     "checked_at": "2026-12-29 11:26 KST",
+     "error": ""
+    }
+   },
+   "links": [
+    {
+     "group": "사업·공모",
+     "items": [
+      {
+       "label": "공고·공모",
+       "url": "https://touraz.kr/announcementList"
+      },
+      {
+       "label": "사업소개",
+       "url": "https://touraz.kr/supportBusinessList"
+      },
+      {
+       "label": "입찰공고",
+       "url": "https://touraz.kr/publicTenderList"
+      },
+      {
+       "label": "사업소식",
+       "url": "https://touraz.kr/biznews"
+      },
+      {
+       "label": "홍보·마케팅",
+       "url": "https://touraz.kr/publicRelationsSupport"
+      }
+     ]
+    },
+    {
+     "group": "산업동향",
+     "items": [
+      {
+       "label": "산업동향",
+       "url": "https://touraz.kr/tourismPolicy"
+      },
+      {
+       "label": "관광통계",
+       "url": "https://touraz.kr/statistics"
+      },
+      {
+       "label": "보고서",
+       "url": "https://touraz.kr/report"
+      },
+      {
+       "label": "뉴스레터",
+       "url": "https://touraz.kr/newsletter"
+      }
+     ]
+    },
+    {
+     "group": "기업 네트워크",
+     "items": [
+      {
+       "label": "관광기업지원센터",
+       "url": "https://touraz.kr/networkTourbizCenter"
+      },
+      {
+       "label": "기업정보",
+       "url": "https://touraz.kr/networkOrganization"
+      },
+      {
+       "label": "네트워킹 게시판",
+       "url": "https://touraz.kr/networkGround"
+      }
+     ]
+    },
+    {
+     "group": "서비스",
+     "items": [
+      {
+       "label": "기업 상담",
+       "url": "https://touraz.kr/consulting"
+      },
+      {
+       "label": "교육",
+       "url": "https://touraz.kr/education"
+      },
+      {
+       "label": "워크스페이스",
+       "url": "https://touraz.kr/workspace"
+      }
+     ]
+    }
+   ]
   }
  ],
  "bok": {
   "status": "ok",
   "source": "한국은행 ECOS · snapshot.bok.or.kr 공개 API (/api/chart/getChart)",
-  "fetched_at": "2026-12-29 07:23 KST",
-  "last_ok_at": "2026-12-29 07:23 KST",
+  "fetched_at": "2026-12-29 11:26 KST",
+  "last_ok_at": "2026-12-29 11:26 KST",
   "error": "",
   "items": [
    {
@@ -390,6 +672,14 @@
     {
      "name": "한국은행 금융·경제 스냅샷",
      "desc": "환율·기준금리·물가·소비심리 기준값"
+    },
+    {
+     "name": "관광지식정보시스템(TOURGO)",
+     "desc": "관광 통계·조사·연구보고서·정기간행물 원자료"
+    },
+    {
+     "name": "투어라즈 공고·공모·입찰공고",
+     "desc": "관광기업 지원사업 · KTO 용역 공고 (954건)"
     }
    ],
    "foot": "기준연도·기간·집계 기준을 먼저 쓰고 숫자를 인용합니다."
@@ -414,15 +704,19 @@
     {
      "name": "인텔리전스 뉴스룸",
      "desc": "매일 아침 4개 축 자동 갱신"
+    },
+    {
+     "name": "투어라즈 산업동향·뉴스레터",
+     "desc": "관광산업 동향·보고서·월간 뉴스레터"
     }
    ],
-   "foot": "'왜 바뀌었나'를 읽고, 근거는 다시 6곳에서 확인합니다."
+   "foot": "'왜 바뀌었나'를 읽고, 근거는 다시 7곳에서 확인합니다."
   },
   "steps": [
    {
     "no": "1",
     "title": "흐름 잡기",
-    "desc": "KCTI 국제동향 · 인텔리전스 뉴스룸"
+    "desc": "KCTI 동향 · 투어라즈 산업동향 · 인텔리전스 뉴스룸"
    },
    {
     "no": "2",
@@ -438,7 +732,7 @@
  },
  "gallery": {
   "title": "카드뉴스 10장 — 한 장씩 넘겨 보기",
-  "note": "카드뉴스 10장은 2026-12-27 오후에 만든 '숨은 보물함 5곳' 버전입니다. 이 페이지의 6번째 보물함(한국은행 금융·경제 스냅샷)은 위 카드 06에서 실측값으로 추가했습니다.",
+  "note": "카드뉴스 10장은 2026-12-27 오후에 만든 '숨은 보물함 5곳' 버전입니다. 이 페이지의 6번째 보물함(한국은행 금융·경제 스냅샷)은 12-27, 7번째 보물함(한국관광공사 투어라즈)과 KCTI 하위 채널 링크는 12-29에 추가했습니다.",
   "items": [
    {
     "no": "01",

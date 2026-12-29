@@ -2,7 +2,7 @@
  "brand": "문화·예술·관광·MICE 인텔리전스",
  "title": "지난 호 아카이브",
  "site_url": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
- "generated_at": "2026-12-29 07:23 KST",
+ "generated_at": "2026-12-29 11:28 KST",
  "latest_date": "2026-12-29",
  "vol_count": 7,
  "total_articles": 252,
@@ -3219,6 +3219,11 @@
      "href": "briefs/2026-12-28-weekly.pdf",
      "name": "2026-12-28-weekly.pdf",
      "label": "주간 브리프 PDF · A4 2쪽"
+    },
+    {
+     "href": "briefs/2026-12-28-vol01.pdf",
+     "name": "2026-12-28-vol01.pdf",
+     "label": "창간호 브리프 PDF · A4 2쪽"
     }
    ],
    "articles": [
