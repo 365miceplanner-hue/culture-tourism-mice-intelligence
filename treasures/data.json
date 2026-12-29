@@ -3,8 +3,8 @@
   "title": "데이터 보물함 7곳",
   "brand": "문화·예술·관광·MICE 인텔리전스",
   "edition": "2026.12.29 (화)",
-  "as_of": "2026-12-29 11:26 KST",
-  "as_of_short": "2026.12.29 (화) 11:26 KST",
+  "as_of": "2026-12-29 13:46 KST",
+  "as_of_short": "2026.12.29 (화) 13:46 KST",
   "canonical": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/treasures/",
   "home": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
   "publisher": "KAIROS",
@@ -57,7 +57,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     }
    }
@@ -106,7 +106,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     }
    }
@@ -162,13 +162,13 @@
     "alt": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "stat": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": "Remote end closed connection without response"
     }
    }
@@ -221,13 +221,13 @@
     "g2b": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "lofin": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": "<urlopen error timed out>"
     }
    }
@@ -298,31 +298,31 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "reports": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "trends": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "tourgo": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "data": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     }
    },
@@ -418,7 +418,7 @@
    "accent": "#0c1a33",
    "url": "https://snapshot.bok.or.kr/",
    "url_label": "snapshot.bok.or.kr",
-   "measured_at": "2026-12-29 11:26 KST",
+   "measured_at": "2026-12-29 13:46 KST",
    "status": "ok",
    "status_label": "실측",
    "kpis": [],
@@ -440,7 +440,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     }
    }
@@ -501,19 +501,19 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "announce": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     },
     "tender": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-29 11:26 KST",
+     "checked_at": "2026-12-29 13:46 KST",
      "error": ""
     }
    },
@@ -604,8 +604,8 @@
  "bok": {
   "status": "ok",
   "source": "한국은행 ECOS · snapshot.bok.or.kr 공개 API (/api/chart/getChart)",
-  "fetched_at": "2026-12-29 11:26 KST",
-  "last_ok_at": "2026-12-29 11:26 KST",
+  "fetched_at": "2026-12-29 13:46 KST",
+  "last_ok_at": "2026-12-29 13:46 KST",
   "error": "",
   "items": [
    {
