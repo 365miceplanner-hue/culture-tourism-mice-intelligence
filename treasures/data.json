@@ -3,8 +3,8 @@
   "title": "데이터 보물함 7곳",
   "brand": "문화·예술·관광·MICE 인텔리전스",
   "edition": "2026.12.29 (화)",
-  "as_of": "2026-12-31 13:42 KST",
-  "as_of_short": "2026.12.31 (목) 13:42 KST",
+  "as_of": "2027-01-01 07:18 KST",
+  "as_of_short": "2027.01.01 (금) 07:18 KST",
   "canonical": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/treasures/",
   "home": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
   "publisher": "KAIROS",
@@ -57,7 +57,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     }
    }
@@ -106,7 +106,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     }
    }
@@ -162,13 +162,13 @@
     "alt": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "stat": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": "Remote end closed connection without response"
     }
    }
@@ -221,13 +221,13 @@
     "g2b": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "lofin": {
      "ok": false,
      "http": 0,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": "<urlopen error timed out>"
     }
    }
@@ -298,31 +298,31 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "reports": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "trends": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "tourgo": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "data": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     }
    },
@@ -418,7 +418,7 @@
    "accent": "#0c1a33",
    "url": "https://snapshot.bok.or.kr/",
    "url_label": "snapshot.bok.or.kr",
-   "measured_at": "2026-12-31 13:42 KST",
+   "measured_at": "2027-01-01 07:18 KST",
    "status": "ok",
    "status_label": "실측",
    "kpis": [],
@@ -440,7 +440,7 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     }
    }
@@ -501,19 +501,19 @@
     "main": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "announce": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     },
     "tender": {
      "ok": true,
      "http": 200,
-     "checked_at": "2026-12-31 13:42 KST",
+     "checked_at": "2027-01-01 07:18 KST",
      "error": ""
     }
    },
@@ -604,24 +604,24 @@
  "bok": {
   "status": "ok",
   "source": "한국은행 ECOS · snapshot.bok.or.kr 공개 API (/api/chart/getChart)",
-  "fetched_at": "2026-12-31 13:42 KST",
-  "last_ok_at": "2026-12-31 13:42 KST",
+  "fetched_at": "2027-01-01 07:18 KST",
+  "last_ok_at": "2027-01-01 07:18 KST",
   "error": "",
   "items": [
    {
     "key": "usdkrw",
     "label": "원/달러 환율 (종가)",
-    "value": "1,333.0",
+    "value": "1,325.9",
     "unit": "원",
-    "date": "2026-12-30",
-    "sub": "원/100엔 820.41 · 원/위안 200.11 · 같은 날"
+    "date": "2026-12-31",
+    "sub": "원/100엔 816.34 · 원/위안 200.11 · 같은 날"
    },
    {
     "key": "base_rate",
     "label": "기준금리",
     "value": "3.25",
     "unit": "%",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "sub": "콜금리(익일물) 3.225% (12.30)"
    },
    {
