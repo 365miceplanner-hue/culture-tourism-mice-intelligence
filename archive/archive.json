@@ -2,12 +2,12 @@
  "brand": "문화·예술·관광·MICE 인텔리전스",
  "title": "지난 호 아카이브",
  "site_url": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
- "generated_at": "2026-12-31 13:42 KST",
- "latest_date": "2026-12-31",
- "vol_count": 9,
- "total_articles": 324,
- "unique_articles": 317,
- "duplicate_articles": 7,
+ "generated_at": "2027-01-01 07:17 KST",
+ "latest_date": "2027-01-01",
+ "vol_count": 10,
+ "total_articles": 360,
+ "unique_articles": 346,
+ "duplicate_articles": 14,
  "axes": {
   "A": {
    "label": "문화·예술",
@@ -5737,6 +5737,641 @@
      "dup": false,
      "dup_of": null,
      "first_vol": 9
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "vol": "VOL. 10",
+   "date": "2027-01-01",
+   "date_label": "2027.01.01 (금)",
+   "count": 36,
+   "unique_count": 29,
+   "dup_count": 7,
+   "axis_counts": {
+    "A": 9,
+    "C": 9,
+    "B": 9,
+    "D": 9
+   },
+   "top_tags": [
+    "관광",
+    "전시",
+    "컨벤션",
+    "김포"
+   ],
+   "pdfs": [],
+   "articles": [
+    {
+     "axis": "A",
+     "title": "거제문화예술회관 예술아카데미 전시, 작품 91점 선보여",
+     "source": "새거제신문",
+     "date": "2026-12-31",
+     "time": "11:56",
+     "url": "https://www.saegeoje.com/news/articleView.html?idxno=312520",
+     "summary": "거제시문화예술재단이 12월 21일부터 27일까지 거제문화예술회관 전시실3에서 연 2026 예술아카데미 작품전시회 《일상의 행복》이 마무리됐다.",
+     "tags": [
+      "전시회",
+      "문화예술재단",
+      "문화예술회관"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "A",
+     "title": "2027년도 대구예술발전소 레지던시 입주예술가 모집",
+     "source": "경상투데이",
+     "date": "2026-12-31",
+     "time": "14:56",
+     "url": "https://www.gyeongsangtoday.com/news/view.php?idx=279647",
+     "summary": "대구문화예술진흥원(이하 진흥원) 문화예술기획본부(본부장 이유실)는 예술가의 실험적 창작과 연구 활동을 지원하기 위해 '2027년도 대구예술발전소 레지던시",
+     "tags": [
+      "레지던시",
+      "문화예술",
+      "창작"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "A",
+     "title": "[KAN]\"2026 제9회 혜화아트페어 '소담한 선물전'\" , 혜화아트센터에서 전시",
+     "source": "중...2027 정미년 1 ...",
+     "date": "2026-12-31",
+     "time": "10:12",
+     "url": "https://koreaartnews.com/post/SNpfZ43H",
+     "summary": "코리아아트뉴스 [문화=코리아아트뉴스 이청강 기자] \"2026 제9회 혜화아트페어 '소담한 선물전'\" 문화행사가 서울 종로구 대학로 소재 혜화아트센터에서 지난 12월 19일",
+     "tags": [
+      "아트페어",
+      "아트센터",
+      "문화행사"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 08",
+     "first_vol": 8
+    },
+    {
+     "axis": "A",
+     "title": "전남미술관, 내년 2월 아산조방원미술관 재개관…남종화 연구·계승 나선다",
+     "source": "서울문화투데이",
+     "date": "2026-12-31",
+     "time": "11:45",
+     "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49368",
+     "summary": "서울문화투데이 재개관 전시로는 아산 조방원 상설전과 지역 작가 김상연 초대전을 선보인다. 본관에서는 가나아트센터 기증 작품전을 시작으로 어린이·가족 특별전을 개최한다.",
+     "tags": [
+      "전시",
+      "아트센터",
+      "미술관"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "A",
+     "title": "[문화 장터] 시립예술단 교육 프로그램 공개, 전국 활동 사진작가들 순회전시",
+     "source": "국제신문",
+     "date": "2026-12-31",
+     "time": "14:56",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261231.22013010179",
+     "summary": "국제신문 이어 세 번째 프로그램 'INSIDE THE RESIDENCY 1'(1월 7일)은 정혜련 김미영 작가, 이보성 전시기획자가 참여해 레지던시의 창작 경험과 예술적 교류를 공유하고",
+     "tags": [
+      "레지던시",
+      "예술단",
+      "전시"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "A",
+     "title": "우에노의 숲 미술관",
+     "source": "Arts & Culture",
+     "date": "2027-01-01",
+     "time": "07:15",
+     "url": "https://www.artsnculture.com/news/articleView.html?idxno=7292",
+     "summary": "... 미술협회가 운영하는 사립기관이다. 1972년에 개관한 이 미술관은 상설 전시 없이 주로 현대미술 중심의 수많은 기획전과 매년 열리는 '우에노의 숲 미술관",
+     "tags": [
+      "미술",
+      "미술관",
+      "전시"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "A",
+     "title": "[Art in China] 미술관을 넘어 삶의 현장으로, 제4회 지난국제비엔날레",
+     "source": "데일리아트 Daily Art",
+     "date": "2027-01-01",
+     "time": "03:49",
+     "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6970",
+     "summary": "예술이 전시장 안에서 이루어지는 창작과 감상에 머물지 않고 우리가 살아가는 환경과 어떤 관계를 맺을 수 있는지 살펴보는 전시다. 산둥미술관에서는 75명의",
+     "tags": [
+      "전시",
+      "미술관",
+      "미술"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "A",
+     "title": "메탈하우스 갤러리, 신진 시각예술 작가 개인전 지원 공모",
+     "source": "한국미술신문",
+     "date": "2027-01-01",
+     "time": "04:40",
+     "url": "https://kmisul.com/article/202612312038002",
+     "summary": "전시 기간에 전시가 가능하고 설치·철수 및 영상 촬영에 참여할 수 있어야 하며, 다른 갤러리에 전속되어 있지 않아야 한다. 선정 작가에게는 전시장소",
+     "tags": [
+      "전시",
+      "시각예술",
+      "작가"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "A",
+     "title": "토탈미술관, '스쿨 오브 사이' 전시 실무 플랫폼 개발…”전시 기획의 과정을",
+     "source": "나눈다” - 인터뷰365",
+     "date": "2027-01-01",
+     "time": "06:18",
+     "url": "https://www.interview365.com/news/articleView.html?idxno=112579",
+     "summary": "인터뷰365 인터뷰365 임성규 기자 = 토탈미술관(관장 노준의)이 전시 기획 실무를 기록하는 온라인 플랫폼 '스쿨 오브 사이(School of SAI)'를 개발했다고 31일 밝혔다",
+     "tags": [
+      "전시",
+      "미술관",
+      "미술"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "[제106호-겨울호] 2026년 회고와 2027년 관광 정책 방향",
+     "source": "한국문화관광연구원",
+     "date": "2026-12-31",
+     "time": "00:00",
+     "url": "https://www.kcti.re.kr/web/board/boardContentsView.do?board_id=13&contents_id=b2b61d467892417fb22cd9a9d33d1cb7",
+     "summary": "[관광 시론] - 대체불가 대한민국, 한국관광의 대전환 (황교익 한국문화관광연구원 원장) [기획 특집] 2026년 회고와 2027년 관광 정책 방향 - 인공지능( A I ) 시대, 관광산업의 생태계 변화 전망과 대응 방향 (정광민 한국문화관광연구원…",
+     "tags": [
+      "한국관광정책",
+      "관광",
+      "관광객"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "무창포 신비의 바닷길 축제, 충남 '진품축제' 선정",
+     "source": "로컬엠뉴스 빠른 지역뉴스와 농산어촌뉴스, 여행, 축제, 공연, 로컬맛집",
+     "date": "2026-12-31",
+     "time": "19:57",
+     "url": "https://www.localm.kr/bbs/board.php?bo_table=news&wr_id=5441",
+     "summary": "... 관광 축제에 웰니스 콘텐츠를 접목해 관광객에게는 즐거움과 쉼을, 지역에는 새로운 활력을 주는 서해안 대표 체험형 해양관광 축제로 육성하겠다\"고 밝혔다.",
+     "tags": [
+      "체험관광",
+      "관광",
+      "축제"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "[주말여행가이드] 2027 대관령 눈꽃축제 언제 열리나…입장료·체험·주차·여행코스",
+     "source": "총정리",
+     "date": "2026-12-31",
+     "time": "19:57",
+     "url": "https://www.gangneungnews.kr/news/articleView.html?idxno=71617",
+     "summary": "강릉뉴스 ... 체험, 미식여행을 한꺼번에 즐길 수 있다. 2026년 12월 31일 기준 축제 공식 홈페이지와 평창군 문화관광, 문화체육관광부, 한국관광공사의 안내를 종합해",
+     "tags": [
+      "체험관광",
+      "관광",
+      "축제"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "서울 외국인 관광객 카드 소비 11조 돌파…관광객 증가율의 2.3배",
+     "source": "뉴스아이이에스(news ies)",
+     "date": "2027-01-01",
+     "time": "03:44",
+     "url": "http://www.newsiesports.com/news/articleView.html?idxno=50278",
+     "summary": "뉴스아이이에스(news ies) 주요 관광지 골목상권의 외국인 카드 소비액은 3,926억 원으로 77.4% 증가해 ... 서울시는 관광객의 소비가 지역경제 활성화로 이어지도록 주요 관광명소",
+     "tags": [
+      "주요 관광지",
+      "관광",
+      "관광객"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "의전 없애고 시민이 주인공…군산시간여행축제, 전북 대표축제 최우수 선정",
+     "source": "이트레블뉴스_E-TRAVELNEWS",
+     "date": "2027-01-01",
+     "time": "03:44",
+     "url": "https://m.momonews.com/82529",
+     "summary": "군산에 울려 퍼진 대한독립만세의 함성을 재현한 우리 모두 3.5만세와 주요 관광지 곳곳을 누비며 시간을 모아 기념품으로 교환하는 모아모아 시간 등 체험",
+     "tags": [
+      "주요 관광지",
+      "관광",
+      "축제"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "2027년 국내 여행지 추천…몸과 마음을 치유하는 웰니스 관광지 88곳",
+     "source": "키즈맘",
+     "date": "2026-12-31",
+     "time": "16:11",
+     "url": "https://www.kizmom.com/news/articleView.html?idxno=115008",
+     "summary": "대표적인 신규 관광지는 강원 더한옥헤리티지, 경남 월아산숲속의진주, 경북 ... 문체부 관계자는 “웰니스 관광은 단순한 관광을 넘어 의료·휴양 산업",
+     "tags": [
+      "한옥관광",
+      "관광",
+      "여행"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "순창군, 대만 여행사 초청 팸투어…장류축제 해외관광객 유치 나서",
+     "source": "전북금강일보",
+     "date": "2027-01-01",
+     "time": "04:34",
+     "url": "https://www.gkg.co.kr/m_g.php?uid=187057&ref=aHR0cHM6Ly9tLmdrZy5jby5rci9hX3ZpZXcuaHRtbD91X2lwPTY2LjI0OS42Ni4xOTMmdWlkPTE4NzA1Nw==",
+     "summary": "고추장 만들기 체험-발효문화 콘텐츠 경험... 상품화 가능성 살펴. 순창군과 순창발효관광재단은 지난 6월 30일부터 7",
+     "tags": [
+      "체험관광",
+      "관광",
+      "축제"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "문체부, `우수 웰니스 관광지 88선`으로 특별한 여행 경험하세요",
+     "source": "뉴스체인지",
+     "date": "2026-12-31",
+     "time": "16:11",
+     "url": "http://www.newschange.co.kr/2225540",
+     "summary": "신규 웰니스 관광지는 더한옥헤리티지(강원), 월아산숲속의진주(경남) ... 문체부 정책 담당자는 “'웰니스 관광'은 단순한 관광을 넘어 의료‧휴양 산업",
+     "tags": [
+      "한옥관광",
+      "관광",
+      "여행"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "C",
+     "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인",
+     "source": "한국IT산업뉴스",
+     "date": "2026-12-31",
+     "time": "19:57",
+     "url": "https://www.koreaiin.com/news/1019135",
+     "summary": "경기도 여주시 강천섬이 뜨개를 활용한 참여형 관광 콘텐츠를 통해 체류형 관광지로서의 가능성을 확인했다. 자연경관 감상 중심의 기존 관광 방식에 체험과",
+     "tags": [
+      "체험관광",
+      "관광",
+      "관광객"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "[포토] 서부권 최초 전시컨벤션센터 '코엑스 마곡' 개관",
+     "source": "일요시사",
+     "date": "2026-12-31",
+     "time": "21:30",
+     "url": "https://www.ilyosisa.co.kr/mobile/article_comment.html?no=246048",
+     "summary": "윤진식 코엑스 이사회 의장이 28일 오전 서울 강서구 코엑스마곡에서 열린 '코엑스마곡 컨벤션센터 개관식'에서 개회사를 하고 있다.",
+     "tags": [
+      "컨벤션",
+      "컨벤션센터",
+      "코엑스"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "충남 전시컨벤션센터 2028년 개관",
+     "source": "대전뉴스",
+     "date": "2026-12-31",
+     "time": "13:43",
+     "url": "https://www.daejeonnews.kr/news/articleView.html?idxno=37793",
+     "summary": "충남도는 30일 충남국제전시컨벤션센터 운영·관리 위수탁 계약을 충남개발공사와 체결했다고 밝혔다.충남 최초의 전시 컨벤션 시설인 충남국제전시컨벤션",
+     "tags": [
+      "컨벤션",
+      "컨벤션센터"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "충남국제전시컨벤션센터, 2028년 3월 개관 준비 본격화",
+     "source": "놀뫼신문",
+     "date": "2026-12-31",
+     "time": "13:43",
+     "url": "https://nmn.ff.or.kr/19/?idx=177492333&bmode=view",
+     "summary": "충남개발공사와 3년간 운영·관리 계약…전담 조직 구성·행사 유치 추진충남 최초의 전시·컨벤션 시설인 충남국제전시컨벤션센터가 2028년 3월 개관을 앞두고",
+     "tags": [
+      "컨벤션",
+      "컨벤션센터",
+      "유치"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "B",
+     "title": "방한객 2천만·국제회의 세계 2위…새 역사 쓴 K관광·마이스",
+     "source": "이데일리",
+     "date": "2026-12-31",
+     "time": "17:43",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02768326645684096&mediaCodeNo=257",
+     "summary": "[2026 관광·마이스 10대 뉴스] K컬처·부산앓이 열풍, 대형 포상관광단 귀환 국제회의 개최 순위 국가·도시…동반 亞 1위 관광전략회의 격상, 한중 FTA 후속",
+     "tags": [
+      "국제회의",
+      "마이스",
+      "회의"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "부산상의 \"북항 돔 아레나 선정 환영…복합리조트 등 연계개발 필요\"",
+     "source": "뉴스1",
+     "date": "2027-01-01",
+     "time": "03:01",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6404244",
+     "summary": "또한 단순 돔 아레나 유치에 그치지 않고 복합리조트, 컨벤션 시설 등 ... 리조트, 컨벤션 시설 등 관광·마이스(MICE)와의 연계 개발도 폭넓게 검토",
+     "tags": [
+      "리조트",
+      "MICE",
+      "마이스"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "부산, 2028 G20 정상회의 유치 총력전…행정·기업·시민 '원팀'으로 세계무대 도전",
+     "source": "복지TV부울경방송",
+     "date": "2026-12-31",
+     "time": "17:43",
+     "url": "https://www.wbcb.co.kr/news/articleView.html?idxno=108982",
+     "summary": "2005년 아시아태평양경제협력체(APEC) 정상회의를 성공적으로 개최하며 국제회의 도시로서 역량을 입증한 부산이 다시 한번 세계 정상들이 모이는 국제무대의",
+     "tags": [
+      "국제회의",
+      "정상회의",
+      "APEC"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "충남국제전시컨벤션센터, 개관 준비 본격화",
+     "source": "충남도민일보",
+     "date": "2027-01-01",
+     "time": "06:56",
+     "url": "https://www.cinpnews.kr/news/article.html?no=726230",
+     "summary": "(충남도민일보 문성호 기자) [광고] △ 충청남도청 충남 최초의 전시 컨벤션 시설인 충남국제전시컨벤션센터가 2028년 3월 개관을 앞두고 운영 체계 구축과",
+     "tags": [
+      "전시",
+      "컨벤션",
+      "컨벤션센터"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "서남권 광역 복합컨벤션센터 유치 '3파전' 불붙다 - 영암군",
+     "source": "영암신문",
+     "date": "2026-12-31",
+     "time": "13:43",
+     "url": "https://www.yasinmoon.com/news/articleView.html?idxno=52089",
+     "summary": "전남광주통합특별시의 서남권 광역 복합컨벤션센터 건립사업이 내년도 정부 예산에 기본 용역비 5억원이 반영되면서 본격화되고 있다.",
+     "tags": [
+      "컨벤션",
+      "컨벤션센터",
+      "유치"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "맥쿼리인프라, 잠실 MICE 사업에 8000억 투자…사회인프라 첫 진출",
+     "source": "이투데이",
+     "date": "2027-01-01",
+     "time": "01:58",
+     "url": "https://www.etoday.co.kr/news/view/2667160",
+     "summary": "잠실 MICE 조감도, (맥쿼리자산운용)맥쿼리인프라가 잠실 스포츠·마이스(MICE·기업회의·포상관광·컨벤션·전시) 복합공간 조성사업에 8000억원을",
+     "tags": [
+      "컨벤션",
+      "MICE",
+      "마이스"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "김포시, 지역화폐 혜택 재설계…시민 소비·골목상권 지원 강화",
+     "source": "데일리안",
+     "date": "2026-12-31",
+     "time": "19:43",
+     "url": "https://m.dailian.co.kr/news/view/1734179/%EA%B9%80%ED%8F%AC%EC%8B%9C-%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90-%ED%98%9C%ED%83%9D-%EC%9E%AC%EC%84%A4%EA%B3%84%EC%8B%9C%EB%AF%BC-%EC%86%8C%EB%B9%84-2026",
+     "summary": "김포시청 청사c 김포시 제공. 김포시는 내년 ... 서해 섬 관광에 날개 달다 · 인천, 민선 9기 204개 사업에 56조 투입…미래",
+     "tags": [
+      "김포시관광",
+      "김포",
+      "인천"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "[오늘의 주요일정]인천·김포·부천(12월31일 목요일)",
+     "source": "뉴시스",
+     "date": "2026-12-31",
+     "time": "07:17",
+     "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261228_0003925476",
+     "summary": "[인천·김포·부천=뉴시스] ◇인천시 △오후 11시30분, 송년제야 문화축제, 문화예술회관 ◇김포시 △오전 9시, 부시장 티타임, 소회의실2",
+     "tags": [
+      "김포축제",
+      "김포",
+      "인천"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "D",
+     "title": "김포시, 김포페이 운영 개선으로 민생경제 혜택 확대",
+     "source": "인디포커스",
+     "date": "2026-12-31",
+     "time": "12:43",
+     "url": "http://www.indifocus.kr/sub_read.html?uid=85483&section=sc2&section2=%EA%B2%BD%EC%A0%9C",
+     "summary": "김포시, 김포페이 운영 개선으로 민생경제 혜택 확대. - 2027년부터 김포 ... 관광도시'로 도약 · 김포시, 2027년 대도약 원년 선포... 5대 목표 추진에",
+     "tags": [
+      "김포시관광",
+      "김포",
+      "김포시"
+     ],
+     "dup": true,
+     "dup_of": "VOL. 09",
+     "first_vol": 9
+    },
+    {
+     "axis": "D",
+     "title": "고양 등 경기 12곳 한파주의보",
+     "source": "연합뉴스",
+     "date": "2026-12-31",
+     "time": "20:19",
+     "url": "https://www.yna.co.kr/view/AKR20261231068200527",
+     "summary": "... 경기 12곳에 한파주의보를 발효한다고 밝혔다. 해당 지역은 고양·남양주·의정부·양주·구리·포천·동두천·가평·연천·파주남부·파주서북부·파주동북부이다.",
+     "tags": [
+      "경기서북부",
+      "파주",
+      "고양"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "김포시, 악취민원 구래동천 영업장 23개소 집중 점검… 수질오염 예방 강화",
+     "source": "타임뉴스",
+     "date": "2026-12-31",
+     "time": "21:42",
+     "url": "https://www.timenews.co.kr/article/1812852",
+     "summary": "타임뉴스 ... [김포타임뉴스=김용환기자] 김포시는 구래동천으로 연결된 퇴수 ... 여주세종문화관광재단, 2026년 빈집 예술공간 기획전시 '55개의 소리, 하나",
+     "tags": [
+      "김포시관광",
+      "김포",
+      "강화"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "강화군, 화개정원·강화루지 관광 연계…이용료 할인·공동 홍보",
+     "source": "기호일보",
+     "date": "2026-12-31",
+     "time": "16:11",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045772",
+     "summary": "강화군은 해강개발㈜ 강화리조트와 지역 관광자원 연계 및 활성화를 위한 업무협약을 체결했다. ... AI 추천기사. ×. 인천 강화군, 공립 박물관 새 청사진 그린다",
+     "tags": [
+      "추천 관광",
+      "인천",
+      "강화"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "인천 강화군, 내년 1월 5~13일 13개 읍·면 연두방문 실시... 2027년 군정 운영",
+     "source": "방향 - 한국뉴스",
+     "date": "2026-12-31",
+     "time": "21:35",
+     "url": "https://www.24news.kr/news/articleView.html?idxno=316128",
+     "summary": "한국뉴스 ... 인천관광공사 사장 후보자에 조직 신뢰 회복·관광 불균형 해소 주문 · 인천시의회 임현주 의원, 인천관광공사 사장 후보자에 조직 신뢰 회복·관광. 인천시",
+     "tags": [
+      "인천관광공사",
+      "인천",
+      "강화"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "[신년사] 이기형 김포시장 “2027년은 준비 넘어 성과로 답하는 '김포 대도약'의",
+     "source": "원년 만들겠다”",
+     "date": "2026-12-31",
+     "time": "23:39",
+     "url": "https://www.tournews21.com/news/articleView.html?idxno=151512",
+     "summary": "투어코리아 의료관광 · 매체소개 · 기사제보 · 광고문의 · PC버전 보기 · 팬m_240801. 현재위치. 전국 · 경기 북부. [신년사] 이기형 김포시장 “2027년은 준비 넘어 성과로",
+     "tags": [
+      "김포관광",
+      "김포",
+      "김포시"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "D",
+     "title": "인천시의회 이수현 의원, 인천관광공사 경영 부실 우려 지적… 재무 투명성 강화",
+     "source": "촉구",
+     "date": "2027-01-01",
+     "time": "04:27",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327868",
+     "summary": "전국매일신문 인천시의회 행정안전위원회 이수현 의원(민주·미추홀1)은 지난 30일 열린 민경석 인천관광공사 사장 후보자 인사청문회에서 경영평가 하락과 재무구조 악화,",
+     "tags": [
+      "인천관광공사",
+      "인천",
+      "강화"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
     }
    ]
   }
