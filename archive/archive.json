@@ -2,7 +2,7 @@
  "brand": "문화·예술·관광·MICE 인텔리전스",
  "title": "지난 호 아카이브",
  "site_url": "https://365miceplanner-hue.github.io/culture-tourism-mice-intelligence/",
- "generated_at": "2027-01-01 13:40 KST",
+ "generated_at": "2027-01-01 13:46 KST",
  "latest_date": "2027-01-01",
  "vol_count": 10,
  "total_articles": 360,
@@ -5916,23 +5916,6 @@
     },
     {
      "axis": "C",
-     "title": "순창군, 대만 여행사 초청 팸투어…장류축제 해외관광객 유치 나서",
-     "source": "전북금강일보",
-     "date": "2027-01-01",
-     "time": "13:20",
-     "url": "https://www.gkg.co.kr/m_g.php?uid=187057&ref=aHR0cHM6Ly9tLmdrZy5jby5rci9hX3ZpZXcuaHRtbD91X2lwPTY2LjI0OS42Ni4xOTMmdWlkPTE4NzA1Nw==",
-     "summary": "이번 팸투어는 순창장류축제를 중심으로 해외 관광객 유치 기반을 마련하고, 전주 등 인근 관광지와 연계한 체류형 관광상품 개발을 위해 마련됐다. 대만 주요",
-     "tags": [
-      "주요 관광지",
-      "관광",
-      "축제"
-     ],
-     "dup": false,
-     "dup_of": null,
-     "first_vol": 10
-    },
-    {
-     "axis": "C",
      "title": "[제106호-겨울호] 2026년 회고와 2027년 관광 정책 방향",
      "source": "한국문화관광연구원",
      "date": "2026-12-31",
@@ -6068,17 +6051,17 @@
      "first_vol": 10
     },
     {
-     "axis": "B",
-     "title": "[포토] 서부권 최초 전시컨벤션센터 '코엑스 마곡' 개관",
-     "source": "일요시사",
+     "axis": "C",
+     "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인",
+     "source": "한국IT산업뉴스",
      "date": "2026-12-31",
-     "time": "21:30",
-     "url": "https://www.ilyosisa.co.kr/mobile/article_comment.html?no=246048",
-     "summary": "윤진식 코엑스 이사회 의장이 28일 오전 서울 강서구 코엑스마곡에서 열린 '코엑스마곡 컨벤션센터 개관식'에서 개회사를 하고 있다.",
+     "time": "19:57",
+     "url": "https://www.koreaiin.com/news/1019135",
+     "summary": "경기도 여주시 강천섬이 뜨개를 활용한 참여형 관광 콘텐츠를 통해 체류형 관광지로서의 가능성을 확인했다. 자연경관 감상 중심의 기존 관광 방식에 체험과",
      "tags": [
-      "컨벤션",
-      "컨벤션센터",
-      "코엑스"
+      "체험관광",
+      "관광",
+      "관광객"
      ],
      "dup": false,
      "dup_of": null,
@@ -6214,6 +6197,22 @@
       "컨벤션",
       "MICE",
       "마이스"
+     ],
+     "dup": false,
+     "dup_of": null,
+     "first_vol": 10
+    },
+    {
+     "axis": "B",
+     "title": "신한은행, 잠실 스포츠·MICE 사업 4조 9806억 금융주선",
+     "source": "코리아리포트",
+     "date": "2026-12-31",
+     "time": "15:44",
+     "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56597",
+     "summary": "신한은행이 잠실종합운동장 일대 '서울 스포츠·MICE 복합공간 조성' 민간투자사업의 대표 금융주선기관으로 4조 9,806억 원 규모 프로젝트금융 약정을 체결했다. 국내 민간투자사업 금융약정 가운데 최대 규모다.",
+     "tags": [
+      "컨벤션",
+      "MICE"
      ],
      "dup": false,
      "dup_of": null,
